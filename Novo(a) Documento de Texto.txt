@@ -1,0 +1,5 @@
+Pipeline: é uma sequência de etapas realizadas para transformar uma entrada em um resultado. Cada etapa depende ou dá continuidade à etapa anterior. Um exemplo é: código → testes → compilação → publicação.
+
+Workflow: é um fluxo de trabalho que organiza as tarefas necessárias para realizar uma atividade, podendo envolver pessoas, sistemas e decisões. Um exemplo é: solicitação → aprovação → execução → conclusão.
+
+Diferença: A principal diferença é que o pipeline é focado no processamento e na passagem por etapas, enquanto o workflow é focado na organização e execução de tarefas.
